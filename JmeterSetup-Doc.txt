@@ -1,0 +1,22 @@
+----Jmeter Setup----
+Step:1
+	Download apache jmeter:- https://jmeter.apache.org/download_jmeter.cgi
+-----------------------------------------------------------------
+Step:2
+	Extract zip file and go to bin folder
+-----------------------------------------------------------------
+Step:3
+	double click on jmeter.bat file and start the jmeter
+	Note:- By using jmeter.bat file we can start jmeter software
+-----------------------------------------------------------------
+Step:4
+	1. (Create test plan)			==>	file --> new --> test plan
+	2. (Create thread group)		==>	right click on test plan --> add --> thread(user) --> thread group
+-----------------------------------------------------------------
+Step:5
+	1. (Create HttpRequest)		==>	Right click on thread group --> add --> sampler --> HttpRequest
+	2. (Create View Result tree in Listener)	==> 	Right click on thread group --> add --> listener --> View Result tree
+	3. (Create Summary report in Listener)	==> 	Right click on thread group --> add --> listener --> Summary report
+-----------------------------------------------------------------
+Save this test plan with .jmx extension and run the appliation and test the request
+-----------------------------------------------------------------
